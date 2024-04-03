@@ -2,9 +2,8 @@
 
 ## 1. Creating a project
 
-LINUX USERS: If you're running the editor on Linux, you need to install all SDL libraries first:
-`sudo apt install libsdl2-dev libjpeg-dev libwebp-dev libtiff5-dev libsdl2-image-dev libmikmod-dev libfishsound1-dev libsmpeg-dev liboggz2-dev libflac-dev libfluidsynth-dev libsdl2-mixer-dev libfreetype6-dev libsdl2-ttf-dev -y`
-
+0. LINUX USERS ONLY: If you're running the editor on Linux, you need to install all SDL libraries first:
+    - `sudo apt install libsdl2-dev libjpeg-dev libwebp-dev libtiff5-dev libsdl2-image-dev libmikmod-dev libfishsound1-dev libsmpeg-dev liboggz2-dev libflac-dev libfluidsynth-dev libsdl2-mixer-dev libfreetype6-dev libsdl2-ttf-dev -y`
 1. Download and open [Rokuro Editor](https://github.com/PiotrDeda/rokuro-editor). If no builds are available or if you want to run the latest development version, see [Running Rokuro Editor from code](https://github.com/PiotrDeda/rokuro/wiki/Running-Rokuro-Editor-from-code).
 2. Click "File > New Project".
 3. Select a directory and name. The name will be used both as a folder name and as a .NET solution and project name.
