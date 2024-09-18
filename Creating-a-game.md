@@ -7,7 +7,7 @@
 1. Download and open [Rokuro Editor](https://github.com/PiotrDeda/rokuro-editor).
 2. Click "File > New Project".
 3. Select a directory and name. The name will be used both as a folder name and as a .NET solution and project name.
-4. Wait for the program to build project. Note that currently the Rokuro package is stored in Github Packages which requires authentication. You might need to manually restore the project by following [the official guide](https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-nuget-registry#authenticating-with-a-personal-access-token).
+4. Wait for the program to build project.
 
 ## 2. Using the editor
 
